@@ -1,0 +1,32 @@
+body{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+   background-color: rgb(48, 48, 48);
+}
+.QQQ{
+    border-radius: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    font-size: xxx-large;
+    color: red;
+    display: flex;
+    width: 500px;
+    height: 600px;
+    background: red; 
+    transform-origin: top right;   
+}
+h1{
+    top: 660px;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    left: 700px;
+}
+.QQQ:hover{
+    color: aliceblue;
+    background-color: rgb(43, 0, 255);
+    transform: rotate(40deg);
+    transition: 0.8s;
+}
